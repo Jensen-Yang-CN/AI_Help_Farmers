@@ -1,0 +1,91 @@
+{
+  "pages": [
+    {
+      "path": "pages/BootPage/BootPage",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#DEB887",
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/Home/Home",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#DEB887",
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/LoginRegistration/LoginRegistration",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#DEB887",
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/PublishProducts/PublishProducts",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#DEB887",
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/Ask/Ask",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#DEB887",
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/Market/Market",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#DEB887",
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/MarketPrice/MarketPrice",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#DEB887",
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/Forums/Forums",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#DEB887",
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/UserContent/UserContent",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationBarBackgroundColor": "#DEB887",
+        "navigationBarTextStyle": "black",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "青禾共耕",
+    "navigationBarBackgroundColor": "#DEB887",
+    "backgroundColor": "#F8F8F8"
+  }
+}
